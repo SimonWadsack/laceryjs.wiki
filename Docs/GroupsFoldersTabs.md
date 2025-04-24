@@ -202,3 +202,141 @@ Shows a previously added and hidden `LaceElement`.
 <br>
 
 # Tabs
+
+Tabs are used to provide different pages for elements.
+
+Tabs can be created on the `Lace`.
+
+To create a tab you can call the `addTab` method on the `Lace`. The `addTab` method then returns a new `TabElement` which you can then add the actual tabs to.
+
+**Important:** Just adding a `TabElement` to a `Lace` using the `addTab` method does not add an actual tab. The `TabElement` just represents the container for some tabs. To actually add the tabs there is a `addTab` method on the `TabElement` which returns a `LaceTab`. The `LaceTab` is the actual tab that you can add new elements to. Refer to the `LaceTab` documentation [here](#lacetab).
+
+### `addTab(options?: TabOptions): TabElement`
+
+Creates a new `TabElement`, adds it to the `Lace` and returns it.
+
+| Parameter | Type | Description |
+| --------- | ---- | ----------- |
+| `options` | `TabOptions` | _(Optional)_ Configuration options to customize the tabs. |
+
+**Returns:** `TabElement` - The instance of the newly created and added tabs.
+
+<br>
+
+**Configuration Options (`FolderOptions`)**
+
+``` typescript
+lace.addtab({
+    vertical: false,
+    onTabChange: () => {}
+})
+```
+
+| Option | Type | Default | Description |
+| ------ | ---- | ------- | ----------- |
+| `vertical` | `boolean` | `false` | Render tabs on the left side instead of the top.  |
+| `onTabChange` | `Function` | `() => {}` | Provides a callback if the tabs are changed.  |
+
+<br>
+
+# `TabElement`
+
+The container for adding new tabs.
+
+## Methods
+
+### `addTab(label: string, iconName: string): LaceTab`
+
+Creates a new `LaceTab`, adds it to the `TabElement` and returns it.
+
+| Parameter | Type | Description |
+| --------- | ---- | ----------- |
+| `label` | `string` | The name of the tab, this is a unique identifier for the tab. |
+| `iconName` | `string` | The name of the icon to use for this tab, depends on your Shoelace icon library. Find more information [here](https://shoelace.style/components/icon/#icon-libraries). |
+
+
+**Returns:** `LaceTab` - The instance of the newly created and added tab.
+
+<br>
+
+### `show(label: string): void`
+
+Focuses ancd opens a tab specified by the provided label.
+
+| Parameter | Type | Description |
+| --------- | ---- | ----------- |
+| `label` | `string` | The name of the tab to show. |
+
+<br>
+
+### `getActiveTab(): string`
+
+Gets the name of the currently active tab. Often used together with the `onTabChange` callback from the `TabOptions`.
+
+**Returns:** `string` - The name of the currently active tab.
+
+<br>
+
+### `next(): void`
+
+Show the next tab in the list. If the last tab is active, it will loop back to the first tab.
+
+<br>
+
+# `LaceTab`
+
+The actual tab that holds all of the elements.
+
+## Methods
+
+### `add(element: LaceElement): void`
+
+Adds a new `LaceElement` to the `LaceTab`.
+
+| Parameter | Type | Description |
+| --------- | ---- | ----------- |
+| `element` | `LaceElement` | The element to add (e.g. slider, text, ...). |
+
+<br>
+
+### `addGroup(options?: GroupOptions): GroupElement`
+
+Creates a new `GroupElement`, adds it to the `LaceTab` and returns it.
+
+| Parameter | Type | Description |
+| --------- | ---- | ----------- |
+| `options` | `GroupOptions` | _(Optional)_ Configuration options to customize the group. |
+
+**Returns:** `GroupElement` - The instance of the newly created and added group.
+
+<br>
+
+### `addFolder(options?: FolderOptions): FolderElement`
+
+Creates a new `FolderElement`, adds it to the `LaceTab` and returns it.
+
+| Parameter | Type | Description |
+| --------- | ---- | ----------- |
+| `options` | `FolderOptions` | _(Optional)_ Configuration options to customize the folder. |
+
+**Returns:** `FolderElement` - The instance of the newly created and added folder.
+
+<br>
+
+### `hide(element: LaceElement): void`
+
+Hides a previously added `LaceElement`.
+
+| Parameter | Type | Description |
+| --------- | ---- | ----------- |
+| `element` | `LaceElement` | The element to hide. |
+
+<br>
+
+### `show(element: LaceElement): void`
+
+Shows a previously added and hidden `LaceElement`.
+
+| Parameter | Type | Description |
+| --------- | ---- | ----------- |
+| `element` | `LaceElement` | The element to show. |
