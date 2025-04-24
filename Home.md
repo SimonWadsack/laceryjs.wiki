@@ -2,14 +2,14 @@
 
 ## Getting Started
 
-See the **[Installation Guide](Docs/Installation.md)** for setup instructions.
+See the **[Installation Guide](Installation)** for setup instructions.
 
 ## Documentation
 
-- **[Usage](Docs/usage.md):** Learn how to use the library effectively.
-- **[Groups, Folders and Tabs](Docs/GroupsFoldersTabs.md)** Learn about groups, folders and tabs.
-- **[Elements](Docs/elements.md):** Discover available predefined elements.
-- **[Custom Elements](Docs/custom.md):** Build and integrate custom components.
+- **[Usage](Usage):** Learn how to use the library effectively.
+- **[Groups, Folders and Tabs](GroupsFoldersTabs)** Learn about groups, folders and tabs.
+- **[Elements](Elements):** Discover available predefined elements.
+- **[Custom Elements](Custom):** Build and integrate custom components.
 
 ## Inspiration
 
