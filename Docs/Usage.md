@@ -46,7 +46,7 @@ And that is already it, create your `Lace`, create your elements and add them. N
 > 
 > This approach is more concise and works well if you don't need to reference the `NumberElement` later in your code.
 
-You can find all available elements [here](Elements.md) and how to build your own custom elements [here](Custom.md).
+You can find all available elements [here](Elements) and how to build your own custom elements [here](Custom).
 
 The `Lace` class has a few more options and methods:
 
@@ -105,7 +105,7 @@ Creates a new `GroupElement` to the `Lace` and returns it.
 
 **Returns:** `GroupElement` - The instance of the newly created and added group.
 
-> Refer to [here](GroupsFoldersTabs.md) for more information about groups, folders and tabs.
+> Refer to [here](GroupsFoldersTabs) for more information about groups, folders and tabs.
 
 <br>
 
@@ -119,7 +119,7 @@ Creates a new `FolderElement` to the `Lace` and returns it.
 
 **Returns:** `FolderElement` - The instance of the newly created and added folder.
 
-> Refer to [here](GroupsFoldersTabs.md) for more information about groups, folders and tabs.
+> Refer to [here](GroupsFoldersTabs) for more information about groups, folders and tabs.
 
 <br>
 
@@ -133,7 +133,7 @@ Creates a new `TabElement` to the `Lace` and returns it.
 
 **Returns:** `TabElement` - The instance of the newly created and added tabs.
 
-> Refer to [here](GroupsFoldersTabs.md) for more information about groups, folders and tabs.
+> Refer to [here](GroupsFoldersTabs) for more information about groups, folders and tabs.
 
 <br>
 

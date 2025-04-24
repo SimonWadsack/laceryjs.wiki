@@ -2,15 +2,15 @@
 
 The following document explains the `LaceElement` class and every element available in the library.
 
-To get more details about the `GroupElement`, `FolderElement` and `TabElement` refer to [here](GroupsFoldersTabs.md).
+To get more details about the `GroupElement`, `FolderElement` and `TabElement` refer to [here](GroupsFoldersTabs).
 
-For an introduction and how to use the elemnts please refer to [Getting Started](Usage.md#getting-started).
+For an introduction and how to use the elemnts please refer to [Getting Started](Usage#getting-started).
 
-To build your own custom element refer to [here](Custom.md).
+To build your own custom element refer to [here](Custom).
 
 # `LaceElement` class
 
-The `LaceElement` class is the abstract base class for all elements tht can be added to a `Lace`. There are some methods that can be useful when working with these elements that are defined by the `LaceElement` class. Some methods and functionality however is used for creating new elements, to learn about building your own element based on this class refer to [here](Custom.md).
+The `LaceElement` class is the abstract base class for all elements tht can be added to a `Lace`. There are some methods that can be useful when working with these elements that are defined by the `LaceElement` class. Some methods and functionality however is used for creating new elements, to learn about building your own element based on this class refer to [here](Custom).
 
 ## Methods
 
@@ -46,7 +46,7 @@ element.onChange(() => {
 
 <br>
 
-All other methods are mainly for internal use. To learn about all further methods that are exposed by `LaceElement` please refer to the [here](Custom.md).
+All other methods are mainly for internal use. To learn about all further methods that are exposed by `LaceElement` please refer to the [here](Custom).
 
 <br>
 
