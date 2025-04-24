@@ -97,7 +97,7 @@ Adds a new `LaceElement` to the `Lace`.
 
 ### `addGroup(options?: GroupOptions): GroupElement`
 
-Creates a new `GroupElement` to the `Lace` and returns it.
+Creates a new `GroupElement`, adds it to the `Lace` and returns it.
 
 | Parameter | Type | Description |
 | --------- | ---- | ----------- |
@@ -111,7 +111,7 @@ Creates a new `GroupElement` to the `Lace` and returns it.
 
 ### `addFolder(options?: FolderOptions): FolderElement`
 
-Creates a new `FolderElement` to the `Lace` and returns it.
+Creates a new `FolderElement`, adds it to the `Lace` and returns it.
 
 | Parameter | Type | Description |
 | --------- | ---- | ----------- |
@@ -125,7 +125,7 @@ Creates a new `FolderElement` to the `Lace` and returns it.
 
 ### `addTab(options?: TabOptions): TabElement`
 
-Creates a new `TabElement` to the `Lace` and returns it.
+Creates a new `TabElement`, adds it to the `Lace` and returns it.
 
 | Parameter | Type | Description |
 | --------- | ---- | ----------- |
