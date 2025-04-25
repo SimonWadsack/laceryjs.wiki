@@ -380,6 +380,68 @@ new TextSelectElement("label", VARS, "value", {"zero": "Zero", "one": "One"} {
 
 <br>
 
+# `ButtonElement`
+
+A simple button element to trigger a callback when clicked. It does not bind to any object but instead takes a function to invoke.
+
+## Constructor
+
+```typescript
+new ButtonElement(label: string, onClick: () => void, options?: ButtonOptions)
+```
+
+| Paramater | Type | Description |
+| --------- | ---- | ----------- |
+| `label` | `string` | The text to display on the button. |
+| `onClick` | `() => void` | The function to invoke when the button is clicked. |
+| `options` | `ButtonOptions` | _(Optional)_ Configuration options to customize the element. |
+
+<br>
+
+**Configuration Options (`ButtonOptions`)**
+
+``` typescript
+new ButtonElement("Button", () => { console.log("Click!") } {
+    variant: "default",
+    outline: false,
+    pill: false,
+    prefixIcon: "",
+    sufficIcon: "",
+    iconLibrary: ""
+})
+```
+
+| Option | Type | Default | Description |
+| ------ | ---- | ------- | ----------- |
+| `variant` | `Shoelace variant` | `default` | Changes the color of the button based on the Shoelace variant found [here](https://shoelace.style/components/button#variants). |
+| `outline` | `boolean` | `false` | Renders the button with only an outline instead of filled with color. |
+| `pill` | `boolean` | `false` | Renders the button as a pill button with rounded off sides. |
+| `prefixIcon` | `string` | `""` | Name of the icon to be shown before the text. If left empty, no icon will be shown. |
+| `suffixIcon` | `string` | `""` | Name of the icon to be shown after the text. If left empty, no icon will be shown. |
+| `iconLibrary` | `string` | `""` | Name of the icon library to be used by the prefix and suffic icons. Find more information [here](https://shoelace.style/components/icon/#icon-libraries). |
+
+## Methods
+
+### `setLoading(loading: boolean): void`
+
+Sets if the button should be loading or not. This disables the button and shows a loading spinner.
+
+| Parameter | Type | Description |
+| --------- | ---- | ----------- |
+| `loading` | `boolean` | Make the button loading. |
+
+<br>
+
+### `setDisabled(disabled: boolean): void`
+
+Sets if the button should be disabled or not. This disables the button and makes it unclickable.
+
+| Parameter | Type | Description |
+| --------- | ---- | ----------- |
+| `disabled` | `boolean` | Make the button disabled. |
+
+<br>
+
 # `LabelElement`
 
 A simple label element that displays text. This element is purely for display purposes and does not bind to any object or field.
@@ -412,8 +474,8 @@ new LabelElement("Label", {
 | ------ | ---- | ------- | ----------- |
 | `block` | `boolean` | `false` | Renders the label in block format for longer texts. |
 | `newLine` | `boolean` | `true` | Renders a break html element at the end. |
-| `bold` | `boolean` | `false` | Renders thetext bold. |
-| `italic` | `boolean` | `false` | Renders thetext bold. |
+| `bold` | `boolean` | `false` | Renders the text bold. |
+| `italic` | `boolean` | `false` | Renders the text bold. |
 
 <br>
 

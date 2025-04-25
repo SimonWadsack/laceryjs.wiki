@@ -245,15 +245,15 @@ The container for adding new tabs.
 
 ## Methods
 
-### `addTab(label: string, iconName: string): LaceTab`
+### `addTab(label: string, iconName: string, iconLibrary?: string): LaceTab`
 
 Creates a new `LaceTab`, adds it to the `TabElement` and returns it.
 
 | Parameter | Type | Description |
 | --------- | ---- | ----------- |
 | `label` | `string` | The name of the tab, this is a unique identifier for the tab. |
-| `iconName` | `string` | The name of the icon to use for this tab, depends on your Shoelace icon library. Find more information [here](https://shoelace.style/components/icon/#icon-libraries). |
-
+| `iconName` | `string` | The name of the icon to use for this tab. Find more information [here](https://shoelace.style/components/icon/#icon-libraries). |
+| `iconLibrary` | `string` | _(Optional)_ The name of the icon library to use for this tab's icon. Find more information [here](https://shoelace.style/components/icon/#icon-libraries). |
 
 **Returns:** `LaceTab` - The instance of the newly created and added tab.
 
