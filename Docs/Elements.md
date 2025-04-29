@@ -4,13 +4,13 @@ The following document explains the `LaceElement` class and every element availa
 
 To get more details about the `GroupElement`, `FolderElement` and `TabElement` refer to [here](GroupsFoldersTabs).
 
-For an introduction and how to use the elemnts please refer to [Getting Started](Usage#getting-started).
+For an introduction and how to use the elements please refer to [Getting Started](Usage#getting-started).
 
 To build your own custom element refer to [here](Custom).
 
 # `LaceElement` class
 
-The `LaceElement` class is the abstract base class for all elements tht can be added to a `Lace`. There are some methods that can be useful when working with these elements that are defined by the `LaceElement` class. Some methods and functionality however is used for creating new elements, to learn about building your own element based on this class refer to [here](Custom).
+The `LaceElement` class is the abstract base class for all elements that can be added to a `Lace`. There are some methods that can be useful when working with these elements that are defined by the `LaceElement` class. Some methods and functionality however is used for creating new elements, to learn about building your own element based on this class refer to [here](Custom).
 
 ## Methods
 
@@ -118,7 +118,7 @@ new TextElement("label", VARS, "value", {
 
 | Option | Type | Default | Description |
 | ------ | ---- | ------- | ----------- |
-| `help` | `string` | `""` | A small help text under the number input. |
+| `help` | `string` | `""` | A small help text under the text input. |
 
 <br>
 
@@ -153,7 +153,7 @@ new BooleanElement("label", VARS, "value", {
 
 | Option | Type | Default | Description |
 | ------ | ---- | ------- | ----------- |
-| `help` | `string` | `""` | A small help text under the number input. |
+| `help` | `string` | `""` | A small help text under the boolean input. |
 
 <br>
 
@@ -191,7 +191,7 @@ new SliderElement("label", VARS, "value", {
 
 | Option | Type | Default | Description |
 | ------ | ---- | ------- | ----------- |
-| `help` | `string` | `""` | A small help text under the number input. |
+| `help` | `string` | `""` | A small help text under the slider input. |
 | `min` | `number` | `0` | The minimum number to input. |
 | `max` | `number` | `100` | The maximum number to input. |
 | `step` | `number` | `1` | The amount to increase and decrease when using the small number input buttons.  |
@@ -221,7 +221,7 @@ new ColorElement(label: string, obj: any, key: string, options?: ColorOptions)
 
 **Configuration Options (`ColorOptions`)**
 
-Currently there are not options.
+Currently there are no options.
 
 <br>
 
@@ -259,7 +259,7 @@ new SliderElement("label", VARS, "value", {
 
 | Option | Type | Default | Description |
 | ------ | ---- | ------- | ----------- |
-| `help` | `string` | `""` | A small help text under the number input. |
+| `help` | `string` | `""` | A small help text under the vector input. |
 | `xStep` | `number` | `1` | The amount to increase and decrease the x value when using the small number input buttons.  |
 | `yStep` | `number` | `1` | The amount to increase and decrease the y value when using the small number input buttons.  |
 
@@ -301,7 +301,7 @@ new Vec3Element("label", VARS, "xValue", "yValue", "zValue", {
 
 | Option  | Type     | Default | Description                                                   |
 | ------- | -------- | ------- | ------------------------------------------------------------- |
-| `help`  | `string` | `""`    | A small help text under the number inputs.                   |
+| `help`  | `string` | `""`    | A small help text under the vector inputs.                   |
 | `xStep` | `number` | `1`     | The amount to increase and decrease the x value.             |
 | `yStep` | `number` | `1`     | The amount to increase and decrease the y value.             |
 | `zStep` | `number` | `1`     | The amount to increase and decrease the z value.             |
@@ -340,7 +340,7 @@ new NumberSelectElement("label", VARS, "value", {0: "Zero", 1: "One"} {
 
 | Option | Type | Default | Description |
 | ------ | ---- | ------- | ----------- |
-| `help` | `string` | `""` | A small help text under the number input. |
+| `help` | `string` | `""` | A small help text under the dropdown input. |
 
 <br>
 
@@ -376,7 +376,7 @@ new TextSelectElement("label", VARS, "value", {"zero": "Zero", "one": "One"} {
 
 | Option | Type | Default | Description |
 | ------ | ---- | ------- | ----------- |
-| `help` | `string` | `""` | A small help text under the number input. |
+| `help` | `string` | `""` | A small help text under the dropdown input. |
 
 <br>
 

@@ -261,7 +261,7 @@ Creates a new `LaceTab`, adds it to the `TabElement` and returns it.
 
 ### `show(label: string): void`
 
-Focuses ancd opens a tab specified by the provided label.
+Focuses and opens a tab specified by the provided label.
 
 | Parameter | Type | Description |
 | --------- | ---- | ----------- |
