@@ -380,6 +380,53 @@ new TextSelectElement("label", VARS, "value", {"zero": "Zero", "one": "One"} {
 
 <br>
 
+# `TextureElement`
+
+An image upload that represents a dataURL string in the background.
+
+The field of the object that is bound needs to be a **`string`** and can either have a dataURL or be empty (lets the user upload an image).
+
+## Constructor
+
+``` typescript
+new TextureElement(label: string, obj: any, key: string, options?: TextureOptions)
+```
+
+| Paramater | Type | Description |
+| --------- | ---- | ----------- |
+| `label` | `string` | The label that should be shown for this element |
+| `obj` | `any` | The object to bind this element to. |
+| `key` | `string` | The name of the field of the object to bind to. |
+| `options` | `TextureOptions` | _(Optional)_ Configuration options to customize the element. |
+
+<br>
+
+**Configuration Options (`TextureOptions`)**
+
+``` typescript
+new TextureElement("label", VARS, "value", {
+    size: 80,
+    onTextureAdded = () => {},
+    onTextureRemoved = () => {}
+})
+```
+
+| Option | Type | Default | Description |
+| ------ | ---- | ------- | ----------- |
+| `size` | `number` | `80` | The width and height in pixels of the texture preview. |
+| `onTextureAdded` | `() => void` | `() => {}` | Function to get called when a texture is uploaded. |
+| `onTextureRemoved` | `() => void` | `() => {}` | Function to get called when a texture is removed. |
+
+## Methods
+
+### `hasTexture(): boolean`
+
+Has this element a texture currently or is it empty.
+
+**Returns:** `boolean` - If a texture is present.
+
+<br>
+
 # `ButtonElement`
 
 A simple button element to trigger a callback when clicked. It does not bind to any object but instead takes a function to invoke.
