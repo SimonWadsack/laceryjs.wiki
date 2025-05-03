@@ -382,9 +382,11 @@ new TextSelectElement("label", VARS, "value", {"zero": "Zero", "one": "One"} {
 
 # `TextureElement`
 
-An image upload that represents a dataURL string in the background.
+An image upload that represents a Blob in the background.
 
-The field of the object that is bound needs to be a **`string`** and can either have a dataURL or be empty (lets the user upload an image).
+The field of the object that is bound needs to be a **`Blob | null`** and can either have a image or be null (lets the user upload an image).
+
+> The old `TextureElement` with a binding to a dataURL string is `DataURLTextureElement`, it still exists for backward compatibility, but it is not recommended to use it. The `DataURLTextureElement` is exactly the same as the current `TextureElement`, except that the field of the object that is bound need to be a dataURL string or the empty string.
 
 ## Constructor
 
