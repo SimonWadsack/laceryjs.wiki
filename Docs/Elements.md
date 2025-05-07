@@ -202,7 +202,7 @@ new SliderElement("label", VARS, "value", {
 
 A color input with a RGB picker and some predefined swatches and a label.
 
-The field of the object that is bound needs to be a **`string`** and be in hex format **`#27ae60`** (_`#rrggbb`_).
+The field of the object that is bound needs to be a **`string`** and will be set to `rgb` format, so for example `rgb(42, 142, 242)`. It can initially contain any HTML supported color such as hex.
 
 ## Constructor
 
@@ -334,13 +334,17 @@ new NumberSelectElement(label: string, obj: any, key: string, selectOptions: { [
 
 ``` typescript
 new NumberSelectElement("label", VARS, "value", {0: "Zero", 1: "One"} {
-    help: ""
+    help: "",
+    previews: [],
+    previewSize: 40
 })
 ```
 
 | Option | Type | Default | Description |
 | ------ | ---- | ------- | ----------- |
 | `help` | `string` | `""` | A small help text under the dropdown input. |
+| `previews` | `string[]` | `[]` | An array of paths or links (anything that can be displayed with an \<img\> through src) to show in front of the option element. If this arrays contains a different number of strings as the amount of items in selectOptions, previews will be ignored. |
+| `previewSize` | `number` | `40` | If preview images are provided, the size of the preview images in pixel. |
 
 <br>
 
@@ -370,13 +374,17 @@ new TextSelectElement(label: string, obj: any, key: string, selectOptions: { [ke
 
 ``` typescript
 new TextSelectElement("label", VARS, "value", {"zero": "Zero", "one": "One"} {
-    help: ""
+    help: "",
+    previews: [],
+    previewSize: 40
 })
 ```
 
 | Option | Type | Default | Description |
 | ------ | ---- | ------- | ----------- |
 | `help` | `string` | `""` | A small help text under the dropdown input. |
+| `previews` | `string[]` | `[]` | An array of paths or links (anything that can be displayed with an \<img\> through src) to show in front of the option element. If this arrays contains a different number of strings as the amount of items in selectOptions, previews will be ignored. |
+| `previewSize` | `number` | `40` | If preview images are provided, the size of the preview images in pixel. |
 
 <br>
 
