@@ -499,6 +499,47 @@ Sets if the button should be disabled or not. This disables the button and makes
 
 <br>
 
+# `ButtonSelectElement`
+
+A dropdown of buttons that represent strings in the background. It does not bind to any object but instead takes a function to invoke.
+
+## Constructor
+
+``` typescript
+new ButtonSelectElement(label: string, selectOptions: { [key: string]: string }, onClick: (key: string) => void, options?: ButtonSelectOptions)
+```
+
+| Paramater | Type | Description |
+| --------- | ---- | ----------- |
+| `label` | `string` | The label that should be shown for this element |
+| `selectOptions` | `{ [key: string]: string }` | The available dropdown elements, the key describes the string that is passed to the onClick function and the string represents the actual text that is shown. |
+| `onClick` | `(key: string) => void` | The function to invoke when a button is clicked. The key parameter is the key fromthe selectOptions. |
+| `options` | `ButtonSelectOptions` | _(Optional)_ Configuration options to customize the element. |
+
+<br>
+
+**Configuration Options (`ButtonSelectOptions`)**
+
+``` typescript
+new ButtonSelectOptions("label", {"zero": "Zero", "one": "One"} {
+    variant: "default",
+    outline: true,
+    pill: false,
+    previews: [],
+    previewSize: 40
+})
+```
+
+| Option | Type | Default | Description |
+| ------ | ---- | ------- | ----------- |
+| `variant` | `Shoelace variant` | `default` | Changes the color of the button based on the Shoelace variant found [here](https://shoelace.style/components/button#variants). |
+| `outline` | `boolean` | `true` | Renders the button with only an outline instead of filled with color. |
+| `pill` | `boolean` | `false` | Renders the button as a pill button with rounded off sides. |
+| `previews` | `string[]` | `[]` | An array of paths or links (anything that can be displayed with an \<img\> through src) to show in front of the option element. If this arrays contains a different number of strings as the amount of items in selectOptions, previews will be ignored. |
+| `previewSize` | `number` | `40` | If preview images are provided, the size of the preview images in pixel. |
+
+<br>
+
 # `LabelElement`
 
 A simple label element that displays text. This element is purely for display purposes and does not bind to any object or field.
