@@ -435,6 +435,12 @@ Has this element a texture currently or is it empty.
 
 **Returns:** `boolean` - If a texture is present.
 
+### `updateBlob(): void`
+
+Updates the image source from the bound object.
+
+> Note: This does not trigger an `onChange` and this method is fairly expensive, so only use when the bound object's blob changed.
+
 <br>
 
 # `ButtonElement`
