@@ -130,7 +130,8 @@ Creates a new `FolderElement` and returns it.
 ``` typescript
 lace.addFolder("Folder", {
     darkMode: false,
-    small: true
+    small: true,
+    open: true
 })
 ```
 
@@ -138,6 +139,7 @@ lace.addFolder("Folder", {
 | ------ | ---- | ------- | ----------- |
 | `darkMode` | `boolean` | `false` | Render the whole UI in light or dark mode (just sets the Shoelace theme).  |
 | `small` | `boolean` | `true` | Make the UI elements a bit smaller, for most compact data-driven inspectors, this looks the best.  |
+| `open` | `boolean` | `true` | If the folder should be open or closed by default. |
 
 <br>
 
