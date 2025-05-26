@@ -336,7 +336,8 @@ new NumberSelectElement(label: string, obj: any, key: string, selectOptions: { [
 new NumberSelectElement("label", VARS, "value", {0: "Zero", 1: "One"} {
     help: "",
     previews: [],
-    previewSize: 40
+    previewSize: 40,
+    hoist: true
 })
 ```
 
@@ -345,6 +346,7 @@ new NumberSelectElement("label", VARS, "value", {0: "Zero", 1: "One"} {
 | `help` | `string` | `""` | A small help text under the dropdown input. |
 | `previews` | `string[]` | `[]` | An array of paths or links (anything that can be displayed with an \<img\> through src) to show in front of the option element. If this arrays contains a different number of strings as the amount of items in selectOptions, previews will be ignored. |
 | `previewSize` | `number` | `40` | If preview images are provided, the size of the preview images in pixel. |
+| `hoist` | `boolean` | `true` | If the dropdown can overlap the container, visual example can be found [here](https://shoelace.style/components/dropdown#hoisting). |
 
 <br>
 
@@ -376,7 +378,8 @@ new TextSelectElement(label: string, obj: any, key: string, selectOptions: { [ke
 new TextSelectElement("label", VARS, "value", {"zero": "Zero", "one": "One"} {
     help: "",
     previews: [],
-    previewSize: 40
+    previewSize: 40,
+    hoist: true
 })
 ```
 
@@ -385,6 +388,7 @@ new TextSelectElement("label", VARS, "value", {"zero": "Zero", "one": "One"} {
 | `help` | `string` | `""` | A small help text under the dropdown input. |
 | `previews` | `string[]` | `[]` | An array of paths or links (anything that can be displayed with an \<img\> through src) to show in front of the option element. If this arrays contains a different number of strings as the amount of items in selectOptions, previews will be ignored. |
 | `previewSize` | `number` | `40` | If preview images are provided, the size of the preview images in pixel. |
+| `hoist` | `boolean` | `true` | If the dropdown can overlap the container, visual example can be found [here](https://shoelace.style/components/dropdown#hoisting). |
 
 <br>
 
@@ -532,7 +536,8 @@ new ButtonSelectOptions("label", {"zero": "Zero", "one": "One"} {
     outline: true,
     pill: false,
     previews: [],
-    previewSize: 40
+    previewSize: 40,
+    hoist: true
 })
 ```
 
@@ -543,6 +548,7 @@ new ButtonSelectOptions("label", {"zero": "Zero", "one": "One"} {
 | `pill` | `boolean` | `false` | Renders the button as a pill button with rounded off sides. |
 | `previews` | `string[]` | `[]` | An array of paths or links (anything that can be displayed with an \<img\> through src) to show in front of the option element. If this arrays contains a different number of strings as the amount of items in selectOptions, previews will be ignored. |
 | `previewSize` | `number` | `40` | If preview images are provided, the size of the preview images in pixel. |
+| `hoist` | `boolean` | `true` | If the dropdown can overlap the container, visual example can be found [here](https://shoelace.style/components/dropdown#hoisting). |
 
 <br>
 
